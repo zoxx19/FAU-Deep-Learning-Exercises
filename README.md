@@ -1,6 +1,6 @@
 # FAU Deep Learning Exercise  
 
-![FAU Logo](logo%20images/fau-logo-tech.png)
+![FAU Logo](logo%20images/fau-logo.png)
 
 ### Summer Semester 2025
 
